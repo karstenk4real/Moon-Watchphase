@@ -17,6 +17,7 @@ Watch Face Format cannot read GPS itself. Weather comes from the system for the 
 enable location on phone and watch and set up the Weather app.
 
 ## Limits
+- Customise: long-press the face > Customise (colour, hands, numbers, second hand, info texts).
 - No moonrise/moonset: "visible" means phase plus cloud cover, not whether the moon is above the horizon.
 - Moon is drawn as seen from the northern hemisphere, without sky tilt.
 - Full moon countdown table runs for about 10 years from late 2026.

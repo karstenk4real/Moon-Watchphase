@@ -1,1 +1,21 @@
-<resources><string name="app_name">Moon Night</string></resources>
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Moon Night</string>
+    <string name="cfg_theme">Farbe</string>
+    <string name="cfg_hands">Zeiger</string>
+    <string name="cfg_numbers">Zahlen</string>
+    <string name="cfg_seconds">Sekundenzeiger</string>
+    <string name="cfg_info">Infotexte</string>
+    <string name="theme_blue">Nachtblau</string>
+    <string name="theme_silver">Mondsilber</string>
+    <string name="theme_amber">Bernstein</string>
+    <string name="theme_aurora">Polarlicht</string>
+    <string name="theme_violet">Violett</string>
+    <string name="hands_moon">Mondlicht</string>
+    <string name="hands_classic">Klassisch</string>
+    <string name="hands_fine">Fein</string>
+    <string name="numbers_three">12 / 3 / 9</string>
+    <string name="numbers_roman">Römisch</string>
+    <string name="numbers_all">Alle (1-12)</string>
+    <string name="numbers_none">Keine</string>
+</resources>
